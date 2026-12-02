@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+.env
+*.xtc
+*.trr
+*.cpt
+01_LITERATURE/**/*.pdf
+02_COMPOUNDS/Raw/
